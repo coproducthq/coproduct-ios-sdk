@@ -21,8 +21,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "coproduct_ffi_uniffiFFI",
-            url: "https://github.com/coproducthq/coproduct-ios-sdk/releases/download/1.0.0/coproduct_ffi_uniffiFFI.xcframework.zip",
-            checksum: "eb183678c815ad8d10375f523865173b936600947c725f52c34d13a71108c921"
+            url: "https://github.com/coproducthq/coproduct-ios-sdk/releases/download/1.1.0/coproduct_ffi_uniffiFFI.xcframework.zip",
+            checksum: "52f331212ccebfc50d9ded0d45102b4246b34fe2baf4120f9a277d5d2e5aee86"
         ),
         // Generated bindings, kept out of the products so a plain import of
         // Coproduct does not surface the raw generated API
